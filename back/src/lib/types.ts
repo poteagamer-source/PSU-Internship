@@ -16,7 +16,7 @@ export interface ApplicantInput {
   email: string; phone: string; coordinator: string; coordinatorEmail: string; intro: string; skills: string; portfolioUrl: string; startDate: string; endDate: string; ranks: string[]
 }
 export interface Application extends ApplicantInput {
-  id: string; no: string; ownerId: string; rankIdx: number; status: Status; reason?: string
+  id: string; no: string; ownerId: string; rankIdx: number; status: Status; reason?: string; dept: string
   consentAt: string; noticeVersion?: string; noticeAcknowledgedAt?: string; consentOutcome?: boolean; consentRevokedAt?: string; attachments?: Record<string, { name: string; size: number; type: string; data?: string }>; groupId?: string; applicationRound: 1 | 2; round: 1 | 2; dueAt?: string; letterDue?: string
   decidedBy?: string; decidedById?: string; decidedByRole?: StaffRole
   assignedMentorId?: string; cardConfirmedById?: string
