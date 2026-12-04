@@ -10,4 +10,13 @@ export default defineConfig({
       "/api": "http://localhost:3001",
     },
   },
+  preview: {
+    proxy: {
+      "/api": {
+        target: process.env.API_PROXY_TARGET || "https://psu-internship.onrender.com",
+        changeOrigin: true,
+        xfwd: true,
+      },
+    },
+  },
 });
