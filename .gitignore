@@ -1,5 +1,6 @@
 node_modules/
 .next/
+back/public/
 dist/
 coverage/
 .env

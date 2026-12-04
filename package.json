@@ -3,6 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "concurrently -k -n back,front -c blue,green \"npm:dev:back\" \"npm:dev:front\"",
+    "build": "npm --prefix front ci && npm --prefix front run build && node scripts/copy-frontend.mjs && npm --prefix back ci && npm --prefix back run build",
+    "start": "node scripts/start-back.mjs",
     "dev:back": "npm --prefix back run dev",
     "dev:front": "npm --prefix front run dev"
   },

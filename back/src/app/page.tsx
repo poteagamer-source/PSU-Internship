@@ -1,1 +1,5 @@
-export default function Page() { return <p>Intern API is running. ดู /api/catalog</p> }
+import { redirect } from 'next/navigation'
+
+export default function Page() {
+  redirect('/index.html')
+}
