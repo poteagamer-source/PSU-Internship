@@ -1,0 +1,12 @@
+{
+  "name": "intern-system",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n back,front -c blue,green \"npm:dev:back\" \"npm:dev:front\"",
+    "dev:back": "npm --prefix back run dev",
+    "dev:front": "npm --prefix front run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
