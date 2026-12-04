@@ -11,6 +11,7 @@ export default defineConfig({
     },
   },
   preview: {
+    allowedHosts: ["psu-internship.onrender.com", "psu-internship-1.onrender.com"],
     proxy: {
       "/api": {
         target: process.env.API_PROXY_TARGET || "https://psu-internship.onrender.com",
